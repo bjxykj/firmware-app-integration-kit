@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Office temporary files
+~$*
+.~lock.*#
+
+# Local exports and logs
+*.log
+*.bak
+export/
